@@ -1,0 +1,4 @@
+repository "ARSolarSystem/ARSolarSystem@13469957409119@cloud"
+  path "/"
+    br "/main"
+    co "/main"
