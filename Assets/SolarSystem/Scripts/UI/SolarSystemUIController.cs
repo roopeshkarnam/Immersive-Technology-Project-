@@ -178,8 +178,17 @@ public class SolarSystemUIController : MonoBehaviour
 
     void ToggleControls()
     {
-        if (controlsPanel != null)
-            controlsPanel.SetActive(!controlsPanel.activeSelf);
+        if (controlsPanel == null) return;
+
+        bool showControls = !controlsPanel.activeSelf;
+        controlsPanel.SetActive(showControls);
+
+        if (controlsButton != null)
+        {
+            Text buttonText = controlsButton.GetComponentInChildren<Text>();
+            if (buttonText != null)
+                buttonText.text = showControls ? "HIDE CONTROLS" : "CONTROLS";
+        }
     }
 
     // RESET SELECTED PLANET
