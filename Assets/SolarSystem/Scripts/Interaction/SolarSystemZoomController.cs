@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class SolarSystemZoomController : MonoBehaviour
 {
+private const float FocusZoomLevel = 2.2f;
+
     Transform root;
     Transform followTarget;
     float normalDistance;
@@ -46,7 +48,7 @@ public class SolarSystemZoomController : MonoBehaviour
     {
         if (root == null || target == null) return;
         followTarget = target;
-        SetZoom(2.2f);
+        SetZoom(FocusZoomLevel);
         KeepTargetCentered();
     }
 

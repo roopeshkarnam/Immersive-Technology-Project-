@@ -4,6 +4,7 @@ using UnityEngine.EventSystems;
 
 public class SolarSystemInputController : MonoBehaviour
 {
+    private const float MouseDragThreshold = 5f;
     SolarSystemManager manager;
     Vector2 previousPosition;
     Vector2 startPosition;
@@ -78,7 +79,7 @@ public class SolarSystemInputController : MonoBehaviour
         if (Mouse.current.leftButton.isPressed && !overUI)
         {
             Vector2 delta = position - previousPosition;
-            if (Vector2.Distance(position, startPosition) > 5f) dragging = true;
+            if (Vector2.Distance(position, startPosition) > MouseDragThreshold) dragging = true;
             if (dragging) manager.RotateSystem(delta);
             previousPosition = position;
         }
