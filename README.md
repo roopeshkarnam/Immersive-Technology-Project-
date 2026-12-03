@@ -2,7 +2,7 @@ AR Solar System Explorer
 
 About the Project
 
-We developed an **AR Solar System Explorer** using Unity and C#. The main idea behind this project is to make exploring the Solar System more interactive with the help of Augmented Reality.
+We developed an AR Solar System Explorer using Unity and C#. The main idea behind this project is to make exploring the Solar System more interactive with the help of Augmented Reality.
 
 Using an Android smartphone, users can view and explore a 3D Solar System through the phone's camera. They can select different planets, zoom in, view information about them and interact with different simulation controls.
 
