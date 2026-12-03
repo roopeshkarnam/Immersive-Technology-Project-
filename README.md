@@ -51,44 +51,6 @@ Some of the main features we implemented are:
 - Reset and Overview: Users can reset the simulation and return to the overall view.
 - Android Application: The project has been built and tested on a physical Android smartphone.
 
-Project Folder Structure
-
-We have organised our scripts into different folders based on their functionality, so that the project is easier to understand and work with.
-
-ARSolarSystem/
-│
-├── Assets/
-│   ├── Scenes/
-│   │   └── SampleScene.unity
-│   │
-│   └── SolarSystem/
-│       └── Scripts/
-│           ├── Core/
-│           │   ├── PlanetData.cs
-│           │   ├── SolarSystemBuilder.cs
-│           │   └── SolarSystemManager.cs
-│           │
-│           ├── Interaction/
-│           │   ├── CelestialInfo.cs
-│           │   ├── PlanetSelectionController.cs
-│           │   ├── SolarSystemInputController.cs
-│           │   └── SolarSystemZoomController.cs
-│           │
-│           ├── Moons/
-│           │   └── MoonOrbit.cs
-│           │
-│           ├── Planets/
-│           │   ├── PlanetOrbit.cs
-│           │   └── PlanetSpin.cs
-│           │
-│           └── UI/
-│               └── SolarSystemUIController.cs
-│
-├── Packages/
-├── ProjectSettings/
-└── README.md
-
-
 Scripts and Their Purpose
 
 We have separated the C# scripts according to the tasks they handle.
